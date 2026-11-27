@@ -27,19 +27,25 @@ A Minecraft network that isn't public yet. I work on it when I have time to spar
 
 ## What I've built
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **[VanguardRP.cz](https://vanguardrp.cz)** | Website with Cfx login, ticket system, character list, faction recruitment and admin tools | Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · shadcn/ui · Motion · Lenis · Drizzle ORM · MySQL |
-| **Wildoria.cz** | Website with news, team page, a store with a credit system connected to the game server, and a full user & admin panel | React 19 · TypeScript · Vite 6 · Tailwind CSS · Express 5 · MySQL · Stripe |
-| **[nyvrakk.dev](https://nyvrakk.dev)** | My personal website: live Discord activity, interactive terminal, music player, admin panel | React 19 · TypeScript · Vite · Tailwind CSS 4 · Motion · Express |
+### [VanguardRP.cz](https://vanguardrp.cz)
 
-The source code of these projects is private.
+Website with Cfx login, ticket system, character list, faction recruitment and admin tools.
 
-**Minecraft plugins**
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,mysql" height="36" alt="Next.js, React, TypeScript, Tailwind CSS, MySQL"> <sub>+ shadcn/ui · Motion · Lenis · Drizzle ORM</sub>
 
-- **CrossPlaceholders**: cross-server placeholders with database integration and multi-server support.
-- **MSG Proxy System**: private messages with spy mode, message toggle and replies.
-- **Proxy Server Management**: starts new servers automatically when the others reach 80 % capacity. Handy for lobbies and game servers.
+### Wildoria.cz
+
+Website with news, team page, a store with a credit system connected to the game server, and a full user & admin panel.
+
+<img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,express,mysql" height="36" alt="React, TypeScript, Vite, Tailwind CSS, Express, MySQL"> <sub>+ Stripe</sub>
+
+### [nyvrakk.dev](https://nyvrakk.dev)
+
+My personal website: live Discord activity, interactive terminal, music player, admin panel.
+
+<img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,express,nodejs" height="36" alt="React, TypeScript, Vite, Tailwind CSS, Express, Node.js">
+
+<sub>The source code of these projects is private.</sub>
 
 ## Tech
 
@@ -49,15 +55,6 @@ The source code of these projects is private.
 </picture>
 
 Also: Minecraft & FiveM development, running my own home server, AI agents, leading a team and planning projects.
-
-## Live on Discord
-
-<a href="https://discord.com/users/861982305978810408">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://lanyard.cnrad.dev/api/861982305978810408?theme=dark&bg=0d0e0c&borderRadius=6px&idleMessage=Probably%20on%20a%20roof%20or%20coding">
-    <img alt="Discord presence" src="https://lanyard.cnrad.dev/api/861982305978810408?theme=light&borderRadius=6px&idleMessage=Probably%20on%20a%20roof%20or%20coding">
-  </picture>
-</a>
 
 ## Contact
 
