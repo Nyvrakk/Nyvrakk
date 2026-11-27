@@ -25,36 +25,7 @@ A Czech roleplay server set in an American environment, played under its own leg
 **Owner @ Wildoria.cz** · Minecraft · *on hold*
 A Minecraft network that isn't public yet. I work on it when I have time to spare.
 
-## What I've built
-
-### [VanguardRP.cz](https://vanguardrp.cz)
-
-Website with Cfx login, ticket system, character list, faction recruitment and admin tools.
-
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,mysql" height="36" alt="Next.js, React, TypeScript, Tailwind CSS, MySQL"> <sub>+ shadcn/ui · Motion · Lenis · Drizzle ORM</sub>
-
-### Wildoria.cz
-
-Website with news, team page, a store with a credit system connected to the game server, and a full user & admin panel.
-
-<img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,express,mysql" height="36" alt="React, TypeScript, Vite, Tailwind CSS, Express, MySQL"> <sub>+ Stripe</sub>
-
-### [nyvrakk.dev](https://nyvrakk.dev)
-
-My personal website: live Discord activity, interactive terminal, music player, admin panel.
-
-<img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,express,nodejs" height="36" alt="React, TypeScript, Vite, Tailwind CSS, Express, Node.js">
-
-<sub>The source code of these projects is private.</sub>
-
-## Tech
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,java,kotlin,lua,html,css,react,nextjs,tailwind,vite,express,mysql,linux,windows,blender,idea,vscode,git,github&perline=10&theme=dark">
-  <img alt="TypeScript, JavaScript, Java, Kotlin, Lua, HTML, CSS, React, Next.js, Tailwind CSS, Vite, Express, MySQL, Linux, Windows, Blender, IntelliJ IDEA, VS Code, Git, GitHub" src="https://skillicons.dev/icons?i=ts,js,java,kotlin,lua,html,css,react,nextjs,tailwind,vite,express,mysql,linux,windows,blender,idea,vscode,git,github&perline=10&theme=light">
-</picture>
-
-Also: Minecraft & FiveM development, running my own home server, AI agents, leading a team and planning projects.
+Projects, tech stack and more on **[nyvrakk.dev](https://nyvrakk.dev)**.
 
 ## Contact
 
